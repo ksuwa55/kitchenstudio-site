@@ -7,7 +7,7 @@ export default function Home() {
       <section className="hero heroGradient" aria-label="Hero">
         <div className="heroVideoWrap" aria-hidden>
           <video autoPlay muted loop playsInline poster="/assets/media/poster.jpg">
-            <source src="/assets/media/miyabisaiHP_movie.mp4" type="video/mp4" />
+            <source src="/assets/media/HOME_movie0711.mp4" type="video/mp4" />
           </video>
         </div>
       </section>
@@ -33,7 +33,7 @@ export default function Home() {
           <h2 className="section-title">サービス</h2>
           <div className="service-grid">
             <div className="rental">
-              <img src="/assets/media/main1.jpg" alt="レンタルスペース" />
+              <img src="/assets/media/picture_1.jpg" alt="レンタルスペース" />
               <p>
                 レンタルスペース
                 <br />

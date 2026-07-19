@@ -25,7 +25,7 @@ const INSTRUCTORS = [
     name: "TーMASAMI",
     role:
       "野菜ソムリエプロ・J-Veganist・発酵料理士インストラクター・発酵ごはんとお菓子のmadoi認定講師・SBS学苑講師",
-    photo: "/assets/media/instructor_pic.JPG",
+    photo: "/assets/media/koushi.jpg",
     bio:
       "季節の食材と家庭の台所にフィットするレシピを提案。植物由来の出汁から発酵まで、日常に活きる技を大切にしています。",
     tags: ["旬の野菜", "発酵", "ヴィーガン料理"],

@@ -137,7 +137,7 @@ export default function LessonPage() {
                         <li key={i} className="metaItem">{formatDate(d.date)}</li>
                       ))}
                     </ul>
-                    <span className="metaItem">定員 {c.capacity} 名</span>
+                    <span className="metaItem">定員 各 {c.capacity} 名</span>
                   </div>
                   {c.description && <p className="lessonDesc">{c.description}</p>}
                   <div className="lessonFoot">

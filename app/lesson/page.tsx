@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 import "./lesson.css";
 
 type LessonDate = {
-  id: string;
-  dateItem: string;
+  fieldId: string;
+  date: string;
 };
 
 type LessonItem = {
@@ -133,7 +133,7 @@ export default function LessonPage() {
                   <h3 className="lessonTitle">{c.title}</h3>
                   <div className="lessonMeta">
                     <span className="metaItem">
-                      {c.dates?.map((d) => formatDate(d.dateItem)).join(" / ")}
+                      {c.dates?.map((d) => formatDate(d.date)).join(" / ")}
                     </span>
                     <span className="dot">・</span>
                     <span className="metaItem">定員 {c.capacity} 名</span>

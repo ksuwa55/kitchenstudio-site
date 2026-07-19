@@ -132,10 +132,11 @@ export default function LessonPage() {
                 <div className="lessonMain">
                   <h3 className="lessonTitle">{c.title}</h3>
                   <div className="lessonMeta">
-                    <span className="metaItem">
-                      {c.dates?.map((d) => formatDate(d.date)).join(" / ")}
-                    </span>
-                    <span className="dot">・</span>
+                    <ul className="dateList">
+                      {c.dates?.map((d, i) => (
+                        <li key={i} className="metaItem">{formatDate(d.date)}</li>
+                      ))}
+                    </ul>
                     <span className="metaItem">定員 {c.capacity} 名</span>
                   </div>
                   {c.description && <p className="lessonDesc">{c.description}</p>}

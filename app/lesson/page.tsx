@@ -3,21 +3,26 @@
 import { useEffect, useState } from "react";
 import "./lesson.css";
 
+type LessonDate = {
+  id: string;
+  dateItem: string;
+};
+
 type LessonItem = {
   id: string;
   title: string;
-  date: string;
+  dates: LessonDate[];
   capacity: number;
   price: string;
   image?: { url: string };
   applyUrl: string;
   order?: number;
-  desc?: string;
+  description?: string;
 };
 
 const INSTRUCTORS = [
   {
-    name: "Masami Takechi",
+    name: "TーMASAMI",
     role:
       "野菜ソムリエプロ・J-Veganist・発酵料理士インストラクター・発酵ごはんとお菓子のmadoi認定講師・SBS学苑講師",
     photo: "/assets/media/instructor_pic.JPG",
@@ -71,7 +76,7 @@ export default function LessonPage() {
 
       <main className="lessonPage">
         <section id="concept" className="section">
-          <h1 className="pageTitle">ヴィーガンフードレッスン(毎月第２土曜日及び第３土曜日または日曜日＋不定)</h1>
+          <h1 className="pageTitle">ヴィーガンフードレッスン(毎月第２土曜日及び第３または第4土曜日か日曜日＋不定)</h1>
           <p className="lead">
             野菜ソムリエプロ、J-Veganist、発酵料理士インストラクター、発酵ごはんとお菓子のmadoi認定講師のオーナーが、
             旬の野菜をテーマに発酵調味料を活かしたお料理のレッスンをします。
@@ -127,15 +132,17 @@ export default function LessonPage() {
                 <div className="lessonMain">
                   <h3 className="lessonTitle">{c.title}</h3>
                   <div className="lessonMeta">
-                    <span className="metaItem">{formatDate(c.date)}</span>
+                    <span className="metaItem">
+                      {c.dates?.map((d) => formatDate(d.dateItem)).join(" / ")}
+                    </span>
                     <span className="dot">・</span>
                     <span className="metaItem">定員 {c.capacity} 名</span>
                   </div>
-                  {c.desc && <p className="lessonDesc">{c.desc}</p>}
+                  {c.description && <p className="lessonDesc">{c.description}</p>}
                   <div className="lessonFoot">
                     <div className="lessonPrice">{c.price}</div>
                     <a className="btnPrimary" href={c.applyUrl} target="_blank" rel="noopener noreferrer">
-                      申し込む
+                      詳細・申込
                     </a>
                   </div>
                 </div>

@@ -8,7 +8,7 @@ export default function Rental() {
   const youtubeId = "dQw4w9WgXcQ";
   const heroImages = [
     "/assets/media/kitchin1.jpg",
-    "/assets/media/space1.jpg",
+    "/assets/media/picture_3.jpg",
   ];
 
   return (
@@ -16,7 +16,7 @@ export default function Rental() {
       {/* hero section */}
       <section className="hero heroGradient pageHero" aria-label="Hero">
         <div className="heroImageWrap">
-          <img src="/assets/media/main1.jpg" alt="レンタルスペースの内観" />
+          <img src="/assets/media/picture_2.jpg" alt="レンタルスペースの内観" />
         </div>
       </section>
 

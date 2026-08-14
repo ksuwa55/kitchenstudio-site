@@ -78,7 +78,7 @@ export default function LessonPage() {
         <section id="concept" className="section">
           <h1 className="pageTitle">ヴィーガンフードレッスン(毎月第２土曜日及び第３または第4土曜日か日曜日＋不定)</h1>
           <p className="lead">
-            野菜ソムリエプロ、J-Veganist、発酵料理士インストラクター、発酵ごはんとお菓子のmadoi認定講師のオーナーが、
+            野菜ソムリエプロ、J-Veganist、発酵料理士トップインストラクター、発酵ごはんとお菓子のmadoi認定講師のオーナーが、
             旬の野菜をテーマに発酵調味料を活かしたお料理のレッスンをします。
           </p>
         </section>

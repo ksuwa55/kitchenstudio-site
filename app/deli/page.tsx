@@ -37,7 +37,7 @@ export default function DeliPage() {
         <section id="concept" className="section">
           <h1 className="pageTitle">プラントベースデリ(要予約)</h1>
           <p className="lead">
-            野菜ソムリエプロ、J-Veganist、発酵料理士インストラクター、発酵ごはんとお菓子のmadoi認定講師のオーナーが野菜と豆のおかずを発酵調味料を使って調理したお弁当を販売します。
+            野菜ソムリエプロ、J-Veganist、発酵料理士トップインストラクター、発酵ごはんとお菓子のmadoi認定講師のオーナーが野菜と豆のおかずを発酵調味料を使って調理したお弁当を販売します。
             <br />
             フルヴィーガン（動物性のものをいっさい含まない）またはゆるヴィーガン（卵や調味料の一部に動物性のものを使用）
             <br />

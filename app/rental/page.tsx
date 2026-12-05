@@ -123,7 +123,7 @@ export default function Rental() {
             <div className="videoWrap">
               <iframe
                 className="ytFrame"
-                src="https://www.youtube.com/embed/XwHVp5HzlT8"
+                src="https://www.youtube.com/embed/v=i3RRpTKGPho"
                 title="入館方法"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
